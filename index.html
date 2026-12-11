@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MacroBud</title>
+<meta name="claude:search" content="Landing page for MacroBud, an Android macro and calorie tracking app with a buddy dog called Rex who levels up as you log food consistently. Bold yellow poster style with black sticker outlines, coloured feature panels with app screenshots, a privacy section and a made-by section. Similar to an app marketing site or Play Store landing page.">
+<meta name="description" content="MacroBud: snap a nutrition label, hit your protein, and watch your buddy level up as you stay consistent. Made by a brother and sister in Australia.">
+<link rel="icon" href="img/rex.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: friendly, upbeat, no pressure; talks like the app does.
+   IDEA: a sheet of die-cut stickers, the same sticker panels as the Play Store shots.
+   PICTURE: Sam's Rex, big, as a white-edged sticker beside a tilted phone panel.
+   COLOUR and TYPE: app yellow #ffd84a dominant, cream #f6efdf support, ink #17140a outlines; panel colours mint, pink, orange, blue, lilac. Space Grotesk.
+   LAYOUT: yellow hero, sideways strip of feature stickers, buddy band, privacy band, makers note, footer. */
+:root{color-scheme:light dark;
+  --y:#ffd84a;--ink:#17140a;
+  --bg:light-dark(#f6efdf,#17140a);--fg:light-dark(#17140a,#f6efdf);--card:light-dark(#fffaf0,#24201a);--soft:light-dark(#4a4536,#cfc7b4);
+  --hero:#ffd84a;--heroFg:#17140a;--line:light-dark(#17140a,#f6efdf)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{overflow-x:clip;scroll-padding-top:80px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.55 "Space Grotesk",system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--line);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(40px,6vw,88px) max(5vw,16px)}
+h1,h2,h3{font-weight:700;line-height:1.05;text-wrap:balance;margin:0}
+h1{font-size:clamp(40px,6.4vw,76px);letter-spacing:-.02em}
+h2{font-size:clamp(32px,4.4vw,52px);letter-spacing:-.015em}
+h3{font-size:24px;line-height:1.15}
+p{margin:0}
+.lede{font-size:clamp(18px,2vw,22px);max-width:34ch}
+/* sticker look: bold outline + offset hard shadow */
+.stk{border:3px solid var(--ink);border-radius:22px;box-shadow:6px 6px 0 var(--ink)}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:10px 22px;border:3px solid var(--ink);border-radius:16px;
+  background:var(--ink);color:var(--y);font-weight:700;font-size:18px;text-decoration:none;box-shadow:4px 4px 0 var(--ink);transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--ink)}
+.btn.alt{background:#f6efdf;color:var(--ink)}
+.btn svg{width:22px;height:22px;flex:none}
+
+nav{position:sticky;top:0;z-index:5;background:var(--hero);color:var(--heroFg);border-bottom:3px solid var(--ink)}
+nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px 22px;padding:10px max(5vw,16px)}
+.mark{display:flex;align-items:center;gap:10px;font-weight:700;font-size:24px;text-decoration:none;margin-inline-end:auto}
+.mark img{width:40px;height:40px;object-fit:contain}
+nav a.l{font-weight:500;text-decoration:none;padding:10px 2px}
+nav a.l:hover{text-decoration:underline;text-underline-offset:4px}
+nav .btn{min-height:44px;font-size:16px;padding:6px 16px}
+
+.hero{background:var(--hero);color:var(--heroFg)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero .copy{display:grid;gap:24px;justify-items:start}
+.hero .why{font-size:15px;color:#3b3520;max-width:40ch}
+.stage{position:relative;padding-bottom:40px}
+.stage .phone{margin-left:auto;width:min(80%,440px)}
+.stage .rex{position:absolute;left:0;bottom:0;width:min(42%,240px);filter:drop-shadow(0 0 0 #fff) drop-shadow(6px 6px 0 rgba(23,20,10,.9));transform-origin:50% 90%}
+@media (prefers-reduced-motion:no-preference){.stage .rex{animation:wag 3.2s ease-in-out infinite}}
+@keyframes wag{0%,100%{transform:rotate(-2deg)}50%{transform:rotate(2deg) translateY(-6px)}}
+.tag{position:absolute;left:4%;top:4%;background:#fffaf0;color:var(--ink);padding:10px 16px;font-weight:700;border-radius:16px;transform:rotate(-4deg)}
+
+.feat h2{margin-bottom:12px}.feat .sub{color:var(--soft);margin-bottom:28px}
+.strip{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 12px 22px 2px;scrollbar-width:thin}
+.panel{flex:0 0 min(78vw,320px);scroll-snap-align:start;background:var(--c);color:var(--ink);padding:24px 22px 0;display:grid;grid-template-rows:auto auto 1fr;gap:8px;overflow:hidden}
+.panel p{color:#3b3520;font-size:16px}
+.panel img{margin-top:14px;border-radius:12px 12px 0 0;align-self:end}
+.ctrl{display:flex;gap:12px;justify-content:flex-end}
+.ctrl button{width:52px;height:52px;border:3px solid var(--line);border-radius:14px;background:var(--card);color:var(--fg);font:700 22px/1 inherit;cursor:pointer}
+
+.buddy .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.buddy .card{background:#c9b2ff;color:var(--ink);padding:0;overflow:hidden}
+.buddy ul{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:14px}
+.buddy li{display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:start}
+.buddy li b{display:grid;place-items:center;width:44px;height:44px;border:3px solid var(--line);border-radius:12px;background:var(--y);color:var(--ink);font-size:18px}
+.buddy li span{padding-top:8px}
+
+.priv{background:var(--ink);color:#f6efdf}
+.priv .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.priv h2{color:var(--y)}
+.priv .pts{display:grid;gap:14px;margin-top:22px}
+.priv .pts p{padding-inline-start:30px;position:relative}
+.priv .pts p::before{content:"";position:absolute;left:0;top:.45em;width:14px;height:14px;border-radius:4px;background:var(--y)}
+.priv a{color:var(--y)}
+.priv .shot{max-width:300px;justify-self:center;transform:scaleX(-1);filter:drop-shadow(6px 6px 0 var(--y))}
+
+.makers .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(24px,4vw,56px);align-items:center}
+.note{background:var(--card);padding:clamp(24px,3vw,40px);display:grid;gap:16px;transform:rotate(-1deg)}
+.note q{font-size:clamp(22px,2.4vw,28px);font-weight:500;line-height:1.3;quotes:"\201C" "\201D"}
+.note .who{color:var(--soft)}
+.pair{display:flex;gap:16px;flex-wrap:wrap}
+.pair div{flex:1 1 180px;background:var(--y);color:var(--ink);padding:18px;border-radius:18px;border:3px solid var(--ink)}
+.pair b{display:block;font-size:22px}
+
+.cta{background:var(--hero);color:var(--heroFg);text-align:center}
+.cta .wrap{display:grid;gap:22px;justify-items:center}
+.cta .small{font-size:15px}
+
+footer{background:var(--ink);color:#cfc7b4;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between}
+footer a{color:#f6efdf}
+footer nav{all:unset;display:flex;flex-wrap:wrap;gap:8px 22px}
+.help{flex-basis:100%;border-top:1px solid #3b3a30;padding-top:16px}
+
+@media(max-width:820px){
+  .hero .wrap,.buddy .wrap,.priv .wrap,.makers .wrap{grid-template-columns:minmax(0,1fr)}
+  .buddy .card{order:2}
+}
+@media(max-width:600px){nav a.l{display:none}.ctrl{display:none}}
+</style>
+</head>
+<body>
+
+<nav aria-label="Main"><div class="wrap">
+  <a class="mark" href="#top"><img src="img/rex.png" alt="">MacroBud</a>
+  <a class="l" href="#features">Features</a>
+  <a class="l" href="#buddy">Your buddy</a>
+  <a class="l" href="#privacy">Privacy</a>
+  <a class="l" href="#makers">Who made it</a>
+  <a class="btn play" href="https://play.google.com/store/apps/details?id=com.razlab.macrobud">Get the app</a>
+</div></nav>
+
+<header class="hero band" id="top"><div class="wrap">
+  <div class="copy">
+    <h1>Track your macros with a buddy who levels up with you</h1>
+    <p class="lede">Snap a nutrition label, see your day at a glance, and keep Rex happy by showing up. Consistency, made rewarding.</p>
+    <a class="btn play" href="https://play.google.com/store/apps/details?id=com.razlab.macrobud">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 2.5v19l10-9.5L4 2.5Zm11.4 10.8 2.6 2.5-11.3 6.4 8.7-8.9Zm0-2.6L6.7 1.8 18 8.2l-2.6 2.5Zm1.4 1.3 2.9-2.8 2.5 1.4c.8.5.8 1.7 0 2.2l-2.5 1.4-2.9-2.2Z"/></svg>
+      Get it on Google Play</a>
+    <p class="why">Free to download for Android. Made in Australia by Jono and his sister Sam.</p>
+  </div>
+  <div class="stage" aria-hidden="true">
+    <img class="phone" src="img/hero-home.webp" alt="" width="840" height="910">
+    <p class="tag stk">Lv 10, Top Dog</p>
+    <img class="rex" src="img/rex.png" alt="" width="363" height="409">
+  </div>
+</div></header>
+
+<section class="feat band" id="features"><div class="wrap">
+  <h2>Everything on one screen</h2>
+  <p class="sub">Calories, protein and carbs, without the maths.</p>
+  <div class="strip" id="strip" tabindex="0" aria-label="Features, scroll sideways"></div>
+  <div class="ctrl"><button type="button" id="prev" aria-label="Previous feature">&larr;</button><button type="button" id="next" aria-label="Next feature">&rarr;</button></div>
+</div></section>
+
+<section class="buddy band" id="buddy"><div class="wrap">
+  <div class="card stk"><img src="img/buddy.webp" alt="The Your Buddy screen in MacroBud: Rex the dog at level 10, Top Dog, with an XP bar and bones to feed him." width="600" height="789"></div>
+  <div>
+    <h2>Your buddy levels up with you</h2>
+    <p class="lede" style="margin-top:16px">Every meal you log earns treats. Feed your buddy, keep your streak going, and watch them grow.</p>
+    <ul>
+      <li><b>1</b><span>Log food and earn bones to feed your buddy.</span></li>
+      <li><b>2</b><span>Keep a streak going and climb from level 1 to Top Dog.</span></li>
+      <li><b>3</b><span>Collect every buddy card: dog, cat, bird and lizard, each with stages to unlock.</span></li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="priv band" id="privacy"><div class="wrap">
+  <div>
+    <h2>Your food log stays on your phone</h2>
+    <div class="pts">
+      <p>No account to make. What you log is kept in the app on your phone.</p>
+      <p>Label photos are read on your phone and deleted straight after. They are never uploaded.</p>
+      <p>We don't sell your information or use it for advertising.</p>
+      <p>Delete all your data any time from the About screen.</p>
+    </div>
+    <p style="margin-top:22px"><a href="privacy/">Read the full privacy policy</a></p>
+  </div>
+  <img class="shot" src="img/rex.png" alt="" width="363" height="409">
+</div></section>
+
+<section class="makers band" id="makers"><div class="wrap">
+  <div class="pair">
+    <div><b>Jono</b>Builds the app</div>
+    <div><b>Sam</b>Draws every buddy by hand</div>
+  </div>
+  <figure class="note stk" style="margin:0">
+    <q>I made MacroBud because I wanted to make being consistently healthy feel rewarding.</q>
+    <figcaption class="who">Jono, who builds MacroBud with his sister Sam</figcaption>
+  </figure>
+</div></section>
+
+<section class="cta band"><div class="wrap">
+  <h2>Meet Rex today</h2>
+  <a class="btn play" href="https://play.google.com/store/apps/details?id=com.razlab.macrobud">Get it on Google Play</a>
+  <p class="small">For Android phones.</p>
+</div></section>
+
+<footer class="band" style="padding-block:32px"><div class="wrap">
+  <p>&copy; 2026 MacroBud</p>
+  <nav aria-label="Footer">
+    <a href="privacy/">Privacy policy</a>
+    <a href="mailto:razlabdev@gmail.com">Contact: razlabdev@gmail.com</a>
+  </nav>
+  <p class="help">Struggling with food or body image? Free, confidential support is available from the <a href="https://butterfly.org.au">Butterfly Foundation</a> (Australia).</p>
+</div></footer>
+
+<script>
+{
+  const panels = [
+    ['#7cf0c4','Snap the label, we do the sums','Reads kJ or kcal, per serve or per 100g.','scan','The Scan screen, reading a nutrition label'],
+    ['#ff8fb3','See your whole day at a glance','Rings for every goal, plus your last 7 days.','today','The Today screen with rings for calories, protein and carbs'],
+    ['#ffd84a','Hit your protein without the maths','Calories, protein and carbs on one screen.','home','The MacroBud home screen'],
+    ['#ffb27a','Tick off every set','Save your gym days and log every set.','workouts','The Workouts screen'],
+    ['#8fd3ff','Your go-to meals in one tap','Save favourites and build recipes.','favourites','The Favourites screen'],
+    ['#c9b2ff','Collect every buddy card','Dog, cat, bird and lizard, each with stages to unlock.','collection','The buddy card Collection screen'],
+  ];
+  const strip = document.getElementById('strip');
+  strip.innerHTML = panels.map(([c,h,p,img,alt]) =>
+    `<article class="panel stk" style="--c:${c}"><h3>${h}</h3><p>${p}</p><img src="img/${img}.webp" alt="${alt}" width="600" height="789" loading="lazy"></article>`).join('');
+  const step = d => { const w = strip.querySelector('.panel').offsetWidth + 22; strip.scrollBy({left: d*w, behavior: 'smooth'}); };
+  document.getElementById('prev').onclick = () => step(-1);
+  document.getElementById('next').onclick = () => step(1);
+  strip.addEventListener('keydown', e => { if (e.key==='ArrowLeft'){e.preventDefault();step(-1)} if (e.key==='ArrowRight'){e.preventDefault();step(1)} });
+}
+</script>
+</body>
+</html>
