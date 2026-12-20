@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://razlabdev.github.io/sitemap.xml
