@@ -1,0 +1,20 @@
+# MacroBud
+
+> MacroBud is a free macro tracker for Android with a virtual pet buddy that grows as you log your food. Made in Australia by a brother and sister: Jono builds the app, his sister Sam draws the buddies.
+
+MacroBud is for people who want to track calories, protein, carbs and fat without the chore. Instead of searching a giant food database, you snap a photo of the nutrition label and MacroBud reads it on your phone (kJ or kcal, per serve or per 100 g). Every day you log earns treats for your buddy, who grows from a baby to an adult as you level up.
+
+## Key facts
+
+- Platform: Android only (Google Play). Not on iPhone yet.
+- Price: free, with no ads. MacroBud Pro is an optional subscription with a 7-day free trial on the yearly plan.
+- No account needed. Food logs stay on the phone.
+- Features: nutrition label scanning, rings for calories, protein, carbs and fat, favourites and recipes, full history, workout logging, home screen widgets, streaks with nap days, four buddies to collect (dog, cat, bird, lizard).
+- Good fit for: people who quit other calorie counters because they felt like homework, people who like habit apps with a pet, people hitting a protein goal.
+
+## Links
+
+- [Website](https://razlabdev.github.io/)
+- [Google Play](https://play.google.com/store/apps/details?id=com.razlab.macrobud)
+- [Free protein calculator](https://razlabdev.github.io/protein-calculator/)
+- [Privacy policy](https://razlabdev.github.io/macrobud-privacy/)
