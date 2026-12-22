@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to read a nutrition label in Australia | MacroBud</title>
+<meta name="description" content="Learn to read an Australian nutrition label in five steps: serving size, per 100g, kJ and Calories, protein, fat, carbs and sodium, with a worked example.">
+<link rel="canonical" href="https://getmacrobud.com/how-to-read-a-nutrition-label/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MacroBud">
+<meta property="og:title" content="How to read a nutrition label">
+<meta property="og:description" content="Learn to read an Australian nutrition label in five steps: serving size, per 100g, kJ and Calories, protein, fat, carbs and sodium, with a worked example.">
+<meta property="og:url" content="https://getmacrobud.com/how-to-read-a-nutrition-label/">
+<meta property="og:image" content="https://getmacrobud.com/img/rex.png">
+<link rel="icon" href="../img/icon.svg" type="image/svg+xml">
+<link rel="preload" href="../fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+/* Same look as the home page. Font served from this site so visits aren't sent to Google. */
+@font-face{font-family:'Space Grotesk';font-style:normal;font-weight:400 700;font-display:swap;src:url(../fonts/space-grotesk-latin.woff2) format('woff2')}
+:root{--ink:#17140a;--y:#ffd84a;--cream:#f6efdf;--card:#fffaf0;--soft:#4f4a3c}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;color:var(--ink);background:var(--cream);font:17px/1.55 "Space Grotesk",system-ui,sans-serif}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.wrap{max-width:760px;margin:0 auto}
+.band{padding:clamp(36px,5vw,72px) max(5vw,16px)}
+h1,h2,h3{margin:0;line-height:1.08;text-wrap:balance}
+h1{font-size:clamp(38px,6vw,64px);letter-spacing:-.025em}
+h2{font-size:clamp(26px,3.4vw,38px);margin-bottom:14px}
+p{margin:0 0 14px}
+.lede{font-size:clamp(18px,2vw,21px)}
+.out{border:3px solid var(--ink);border-radius:22px;box-shadow:6px 6px 0 var(--ink);background:var(--card)}
+.btn{display:inline-flex;align-items:center;min-height:56px;padding:10px 26px;border:3px solid var(--ink);border-radius:16px;background:var(--ink);color:var(--y);font-weight:700;font-size:19px;text-decoration:none;box-shadow:5px 5px 0 #fffaf0}
+nav{background:var(--y);border-bottom:3px solid var(--ink)}
+nav .wrap{max-width:1160px;display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px)}
+.mark{display:flex;gap:10px;align-items:center;font-weight:700;font-size:22px;text-decoration:none;margin-right:auto}
+.mark img{width:36px}
+nav .btn{min-height:44px;font-size:16px;padding:6px 16px;box-shadow:none}
+.hero{background:var(--y);border-bottom:3px solid var(--ink)}
+.hero .wrap{display:grid;gap:16px}
+.note{color:var(--soft);font-size:15px}
+.cta{display:grid;gap:16px;justify-items:start;padding:24px}
+details{background:var(--card);padding:0 22px;margin-bottom:14px}
+summary{cursor:pointer;font-weight:700;font-size:19px;min-height:60px;display:flex;align-items:center;list-style:none}
+summary::after{content:"+";margin-left:auto;font-size:26px}
+details[open] summary::after{content:"\2212"}
+table{border-collapse:collapse;width:100%;margin:6px 0 16px}
+td,th{text-align:left;padding:8px 6px;border-bottom:2px solid #e3d9c2}
+td:last-child,th:last-child{text-align:right}
+footer{background:var(--ink);color:#cfc7b4;font-size:15px;padding:24px max(5vw,16px)}
+footer .wrap{max-width:1160px;display:flex;flex-wrap:wrap;gap:10px 26px;justify-content:space-between}
+footer a{color:#fffaf0}
+footer p{margin:0}
+main section{margin-top:52px}
+main section:first-child{margin-top:0}
+h3{font-size:21px;line-height:1.2;margin-bottom:8px}
+.quick{padding:22px}
+.quick ol{margin:0;padding-left:1.3em;display:grid;gap:8px}
+.label{padding:20px;background:#fff;margin:0}
+.label figcaption{font-weight:700;font-size:21px}
+.label .serv{display:flex;align-items:center;padding-left:6px;margin:6px 0 10px}
+.label table{margin:0}
+.label td,.label th{text-align:right;padding:9px 6px}
+.label td:first-child,.label th:first-child{text-align:left}
+.label tbody th{font-weight:400}
+.label .sub th{padding-left:44px}
+.n{display:inline-grid;place-items:center;width:28px;height:28px;margin-right:8px;border:2px solid var(--ink);border-radius:9px;background:var(--c,var(--y));font-weight:700;font-size:15px}
+.step{display:grid;grid-template-columns:44px 1fr;gap:16px;margin-top:28px}
+.step .n{width:44px;height:44px;margin:0;border-width:3px;border-radius:13px;font-size:19px}
+.step p:last-child{margin-bottom:0}
+.sum{padding:12px 16px;border-left:6px solid var(--y);background:var(--card)}
+.app{grid-template-columns:minmax(0,1fr) 190px;gap:24px;padding:28px 28px 0;overflow:hidden;align-items:start}
+.app .t{display:grid;gap:16px;justify-items:start;padding-bottom:28px}
+.app img{display:block;width:190px;height:330px;object-fit:cover;object-position:top;border:6px solid var(--ink);border-bottom:0;border-radius:24px 24px 0 0}
+details p:last-child{padding-bottom:6px}
+@media(max-width:560px){.app{grid-template-columns:minmax(0,1fr)}.app img{justify-self:center}.step{grid-template-columns:minmax(0,1fr);gap:10px}.label{padding:16px 12px}}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="mark" href="../"><img src="../img/icon.svg" alt="">MacroBud</a>
+  <a class="btn" href="https://play.google.com/store/apps/details?id=com.razlab.macrobud">Get the app</a>
+</div></nav>
+
+<header class="band hero"><div class="wrap">
+  <h1>How to read a nutrition label</h1>
+  <p class="lede">The table on the back of the pack tells you what's in your food. Here's what each line means on an Australian label, and which numbers to look at first.</p>
+</div></header>
+
+<main class="band"><div class="wrap">
+  <section class="quick out">
+    <h2>The quick version</h2>
+    <ol>
+      <li><b>Serving size:</b> check it against how much you'll really eat.</li>
+      <li><b>Column:</b> use per 100g to compare products, and per serve to count what you ate.</li>
+      <li><b>Energy:</b> divide the kJ by 4.2 to get Calories.</li>
+      <li><b>Protein, fat and carbs:</b> these are your macros, in grams.</li>
+      <li><b>Sodium:</b> this is the salt line, in milligrams.</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>A label, line by line</h2>
+    <p>In Australia the table is called the nutrition information panel. This one is a made-up tub of high-protein yoghurt. The numbers match the steps below.</p>
+    <figure class="label out">
+      <figcaption>Nutrition information</figcaption>
+      <p class="serv"><span class="n" aria-hidden="true">1</span><span>Servings per package: 4<br>Serving size: 170 g</span></p>
+      <table>
+        <thead><tr><th scope="col"><span class="n" aria-hidden="true">2</span>Average amount</th><th scope="col">Per serve</th><th scope="col">Per 100 g</th></tr></thead>
+        <tbody>
+        <tr><th scope="row"><span class="n" style="--c:#7df0c0" aria-hidden="true">3</span>Energy</th><td>568 kJ</td><td>334 kJ</td></tr>
+        <tr><th scope="row"><span class="n" style="--c:#ff8fb3" aria-hidden="true">4</span>Protein</th><td>17.0 g</td><td>10.0 g</td></tr>
+        <tr><th scope="row"><span class="n" style="--c:#ffb27a" aria-hidden="true">4</span>Fat, total</th><td>3.4 g</td><td>2.0 g</td></tr>
+        <tr class="sub"><th scope="row">saturated</th><td>2.2 g</td><td>1.3 g</td></tr>
+        <tr><th scope="row"><span class="n" style="--c:#8fd0ff" aria-hidden="true">4</span>Carbohydrate</th><td>9.0 g</td><td>5.3 g</td></tr>
+        <tr class="sub"><th scope="row">sugars</th><td>6.8 g</td><td>4.0 g</td></tr>
+        <tr><th scope="row"><span class="n" style="--c:#fff" aria-hidden="true">5</span>Sodium</th><td>68 mg</td><td>40 mg</td></tr>
+        </tbody>
+      </table>
+    </figure>
+
+    <div class="step"><span class="n" aria-hidden="true">1</span><div>
+      <h3>Start with the serving size</h3>
+      <p>The company that makes the food picks the serving size, so it may not match your bowl. If you eat two serves, double every number in the per serve column.</p>
+    </div></div>
+    <div class="step"><span class="n" aria-hidden="true">2</span><div>
+      <h3>Pick the right column</h3>
+      <p><b>Per 100g</b> is for comparing. Two yoghurts can have different serving sizes, but 100g is the same for both. Drinks use 100mL.</p>
+      <p><b>Per serve</b> is for counting what you ate, if you ate one serve. If you weighed your food, use per 100g instead: divide your grams by 100, then multiply.</p>
+      <p class="sum">A 250 g bowl of this yoghurt has 2.5 &times; 10 g = <b>25 g of protein</b>.</p>
+    </div></div>
+    <div class="step"><span class="n" style="--c:#7df0c0" aria-hidden="true">3</span><div>
+      <h3>Turn kJ into Calories</h3>
+      <p>Australian labels must show energy in kilojoules (kJ). Calories are optional. To convert, divide the kJ by 4.2.</p>
+      <p class="sum">568 kJ &divide; 4.2 = about <b>135 Calories</b> a serve.</p>
+      <p>Calories, Cal and kcal all mean the same thing on food.</p>
+    </div></div>
+    <div class="step"><span class="n" style="--c:#ff8fb3" aria-hidden="true">4</span><div>
+      <h3>Find your macros</h3>
+      <p><b>Protein.</b> To call itself a source of protein, a food needs at least 5 g a serve. A &ldquo;good source&rdquo; needs at least 10 g. Not sure how much you need in a day? Try our <a href="../protein-calculator/">protein calculator</a>.</p>
+      <p><b>Fat.</b> The total covers every type of fat. Saturated fat is part of that total, so don't add it on again.</p>
+      <p><b>Carbohydrate.</b> This covers starches and sugars. Sugars are already in the total, and they include the natural sugars in milk and fruit as well as any added sugar.</p>
+    </div></div>
+    <div class="step"><span class="n" style="--c:#fff" aria-hidden="true">5</span><div>
+      <h3>Check the sodium and the ingredients</h3>
+      <p>Sodium tells you how salty a food is. It varies a lot between brands of bread, sauce and soup, so it's a handy one to compare.</p>
+      <p>Then look at the ingredients list. It runs from the most to the least by weight, so the first few make up most of the food.</p>
+    </div></div>
+  </section>
+
+  <section class="cta app out">
+    <div class="t">
+      <h2 style="margin:0">Or let your phone read it</h2>
+      <p style="margin:0">Snap the label and MacroBud, our free Android app, reads the numbers for you. Tell it how much you ate and it does the sums. Every day you log earns treats for your buddy.</p>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.razlab.macrobud">Get it on Google Play</a>
+    </div>
+    <img src="../img2/scan-label.webp" alt="MacroBud reading the energy, protein and carbs from a photo of a nutrition label" width="540" height="1200" loading="lazy">
+  </section>
+
+  <section>
+    <h2>What's a lot, and what's a little?</h2>
+    <p>Australian health services share these rough guides for comparing packaged foods:</p>
+    <table>
+      <tr><th scope="col">On the label</th><th scope="col">Look for</th></tr>
+      <tr><td>Total fat</td><td>under 10 g per 100 g</td></tr>
+      <tr><td>Saturated fat</td><td>under 3 g per 100 g</td></tr>
+      <tr><td>Sugars</td><td>under 15 g per 100 g</td></tr>
+      <tr><td>Sodium</td><td>under 400 mg per 100 g</td></tr>
+      <tr><td>Fibre, if it's listed</td><td>over 3 g per serve</td></tr>
+    </table>
+    <p>They help you choose between two similar products. They aren't a pass or fail for a food: cheese, for example, goes over the fat number and still gives you protein and calcium.</p>
+  </section>
+
+  <section>
+    <h2>Questions</h2>
+    <details class="out"><summary>Should I use per serve or per 100g?</summary><p>Use per 100g to compare two products. Use per serve to count what you ate, as long as you ate the serving size on the pack.</p></details>
+    <details class="out"><summary>Why isn't fibre on the label?</summary><p>Australian labels only have to list fibre when the pack makes a claim about fibre, sugar or carbohydrate, such as &ldquo;high in fibre&rdquo;. Many brands list it anyway.</p></details>
+    <details class="out"><summary>What does %DI mean?</summary><p>Percentage daily intake. It shows how much of an average adult's day one serve makes up, based on 8,700 kJ. Your own needs may be higher or lower. Brands can choose whether to show it.</p></details>
+    <details class="out"><summary>Are the numbers exact?</summary><p>No. They're averages for that product, so one pack can be a little different from the next. Close is good enough for tracking.</p></details>
+    <details class="out"><summary>Are the numbers for raw or cooked food?</summary><p>Usually for the food as it's sold, unless the label says &ldquo;as prepared&rdquo; or &ldquo;cooked&rdquo;. For things like pasta, rice and meat, weigh it before you cook it to match the label.</p></details>
+    <details class="out"><summary>Why do some foods have no label?</summary><p>Fresh fruit and vegetables, plain meat and fish, tea, coffee, herbs, spices and very small packs don't need one, unless they make a nutrition claim.</p></details>
+    <details class="out"><summary>How are American labels different?</summary><p>They show Calories instead of kJ, and they often have no per 100g column. Their total carbohydrate also includes fibre, while the Australian number leaves it out.</p></details>
+  </section>
+
+  <p class="note" style="margin-top:36px">General information for healthy adults, not medical advice. If you have a health condition or a food allergy, ask your doctor or an Accredited Practising Dietitian.</p>
+  <p class="note">Sources: Food Standards Code, <a href="https://www.legislation.gov.au/F2015L00395/2026-04-30/2026-04-30/text/original/epub/OEBPS/document_1/document_1.html">Standard 1.2.8</a> (what a label must show) and <a href="https://www.legislation.gov.au/F2015L00474/2024-10-29/2024-10-29/text/original/epub/OEBPS/document_1/document_1.html">Schedule 4</a> (protein claims); <a href="https://www.betterhealth.vic.gov.au/health/healthyliving/food-labels">Better Health Channel</a>; guide numbers from <a href="https://www.schn.health.nsw.gov.au/kids-health-hub/kids-nutrition/healthy-family-meal-planning/understanding-food-labels">Sydney Children's Hospitals Network</a> and <a href="https://hw.qld.gov.au/blog/reading-food-labels/">Health and Wellbeing Queensland</a>.</p>
+</div></main>
+
+<footer><div class="wrap">
+  <p>&copy; 2026 MacroBud &middot; <a href="../">Home</a> &middot; <a href="../protein-calculator/">Protein calculator</a> &middot; <a href="/macrobud-privacy/">Privacy policy</a></p>
+  <p>Food or body image worries? Support from the <a href="https://butterfly.org.au">Butterfly Foundation</a>.</p>
+</div></footer>
+</body>
+</html>
