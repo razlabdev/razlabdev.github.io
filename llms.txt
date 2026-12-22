@@ -17,4 +17,5 @@ MacroBud is for people who want to track calories, protein, carbs and fat withou
 - [Website](https://getmacrobud.com/)
 - [Google Play](https://play.google.com/store/apps/details?id=com.razlab.macrobud)
 - [Free protein calculator](https://getmacrobud.com/protein-calculator/)
+- [How to read a nutrition label (Australia)](https://getmacrobud.com/how-to-read-a-nutrition-label/)
 - [Privacy policy](https://getmacrobud.com/macrobud-privacy/)
