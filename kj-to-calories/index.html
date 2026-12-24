@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>kJ to Calories converter (and Calories to kJ) | MacroBud</title>
+<meta name="description" content="Free kJ to Calories converter. Type in kilojoules or Calories and get the other straight away, with a quick chart and the simple sum to do in your head.">
+<link rel="canonical" href="https://getmacrobud.com/kj-to-calories/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MacroBud">
+<meta property="og:title" content="kJ to Calories converter (and Calories to kJ)">
+<meta property="og:description" content="Free kJ to Calories converter. Type in kilojoules or Calories and get the other straight away, with a quick chart and the simple sum to do in your head.">
+<meta property="og:url" content="https://getmacrobud.com/kj-to-calories/">
+<meta property="og:image" content="https://getmacrobud.com/img/rex.png">
+<link rel="icon" href="../img/icon.svg" type="image/svg+xml">
+<link rel="preload" href="../fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+/* Same look as the home page. Font served from this site so visits aren't sent to Google. */
+@font-face{font-family:'Space Grotesk';font-style:normal;font-weight:400 700;font-display:swap;src:url(../fonts/space-grotesk-latin.woff2) format('woff2')}
+:root{--ink:#17140a;--y:#ffd84a;--cream:#f6efdf;--card:#fffaf0;--soft:#4f4a3c}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;color:var(--ink);background:var(--cream);font:17px/1.55 "Space Grotesk",system-ui,sans-serif}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.wrap{max-width:760px;margin:0 auto}
+.band{padding:clamp(36px,5vw,72px) max(5vw,16px)}
+h1,h2,h3{margin:0;line-height:1.08;text-wrap:balance}
+h1{font-size:clamp(38px,6vw,64px);letter-spacing:-.025em}
+h2{font-size:clamp(26px,3.4vw,38px);margin-bottom:14px}
+p{margin:0 0 14px}
+.lede{font-size:clamp(18px,2vw,21px)}
+.out{border:3px solid var(--ink);border-radius:22px;box-shadow:6px 6px 0 var(--ink);background:var(--card)}
+.btn{display:inline-flex;align-items:center;min-height:56px;padding:10px 26px;border:3px solid var(--ink);border-radius:16px;background:var(--ink);color:var(--y);font-weight:700;font-size:19px;text-decoration:none;box-shadow:5px 5px 0 #fffaf0}
+nav{background:var(--y);border-bottom:3px solid var(--ink)}
+nav .wrap{max-width:1160px;display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px)}
+.mark{display:flex;gap:10px;align-items:center;font-weight:700;font-size:22px;text-decoration:none;margin-right:auto}
+.mark img{width:36px}
+nav .btn{min-height:44px;font-size:16px;padding:6px 16px;box-shadow:none}
+.hero{background:var(--y);border-bottom:3px solid var(--ink)}
+.hero .wrap{display:grid;gap:16px}
+form{padding:22px;display:grid;gap:20px;margin-top:8px}
+form label{font-weight:700;font-size:19px;display:grid;gap:8px}
+form{grid-template-columns:1fr 1fr;align-items:end}
+input[type=number]{font:inherit;font-size:28px;font-weight:700;width:100%;min-height:52px;padding:6px 12px;border:3px solid var(--ink);border-radius:14px;background:#fff}
+.note{color:var(--soft);font-size:15px}
+.cta{display:grid;gap:16px;justify-items:start;padding:24px}
+details{background:var(--card);padding:0 22px;margin-bottom:14px}
+summary{cursor:pointer;font-weight:700;font-size:19px;min-height:60px;display:flex;align-items:center;list-style:none}
+summary::after{content:"+";margin-left:auto;font-size:26px}
+details[open] summary::after{content:"\2212"}
+table{border-collapse:collapse;width:100%;margin:6px 0 16px}
+td,th{text-align:left;padding:8px 6px;border-bottom:2px solid #e3d9c2}
+td:last-child,th:last-child{text-align:right}
+footer{background:var(--ink);color:#cfc7b4;font-size:15px;padding:24px max(5vw,16px)}
+footer .wrap{max-width:1160px;display:flex;flex-wrap:wrap;gap:10px 26px;justify-content:space-between}
+footer a{color:#fffaf0}
+footer p{margin:0}
+.sum{padding:12px 16px;border-left:6px solid var(--y);background:var(--card)}
+main section{margin-top:48px}
+main section:first-child{margin-top:0}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="mark" href="../"><img src="../img/icon.svg" alt="">MacroBud</a>
+  <a class="btn" href="https://play.google.com/store/apps/details?id=com.razlab.macrobud">Get the app</a>
+</div></nav>
+
+<header class="band hero"><div class="wrap">
+  <h1>kJ to Calories converter</h1>
+  <p class="lede">Type a number in either box and the other one fills itself in.</p>
+</div></header>
+
+<main class="band"><div class="wrap">
+  <form class="out" id="conv" novalidate>
+    <label>Kilojoules (kJ)<input id="kj" type="number" inputmode="decimal" min="0" step="any" value="1000"></label>
+    <label>Calories (kcal)<input id="cal" type="number" inputmode="decimal" min="0" step="any" value="239"></label>
+  </form>
+
+  <section>
+    <h2>The sum</h2>
+    <p>One Calorie is 4.184 kilojoules. Rounding that to 4.2 is close enough for food.</p>
+    <p class="sum"><b>kJ to Calories:</b> divide by 4.2. So 840 kJ &divide; 4.2 = 200 Calories.</p>
+    <p class="sum"><b>Calories to kJ:</b> multiply by 4.2. So 150 Calories &times; 4.2 = 630 kJ.</p>
+    <p>No calculator handy? Divide the kJ by 4 and take a little off. 1,000 kJ becomes 250, so call it 240.</p>
+  </section>
+
+  <section>
+    <h2>kJ to Calories chart</h2>
+    <table>
+      <thead><tr><th scope="col">Kilojoules</th><th scope="col">Calories</th></tr></thead>
+      <tbody>
+      <tr><td>100 kJ</td><td>24 Cal</td></tr>
+      <tr><td>200 kJ</td><td>48 Cal</td></tr>
+      <tr><td>300 kJ</td><td>72 Cal</td></tr>
+      <tr><td>400 kJ</td><td>96 Cal</td></tr>
+      <tr><td>500 kJ</td><td>120 Cal</td></tr>
+      <tr><td>750 kJ</td><td>179 Cal</td></tr>
+      <tr><td>1,000 kJ</td><td>239 Cal</td></tr>
+      <tr><td>1,500 kJ</td><td>359 Cal</td></tr>
+      <tr><td>2,000 kJ</td><td>478 Cal</td></tr>
+      <tr><td>2,500 kJ</td><td>598 Cal</td></tr>
+      <tr><td>3,000 kJ</td><td>717 Cal</td></tr>
+      <tr><td>5,000 kJ</td><td>1,195 Cal</td></tr>
+      <tr><td>8,700 kJ</td><td>2,079 Cal</td></tr>
+      <tr><td>10,000 kJ</td><td>2,390 Cal</td></tr>
+      </tbody>
+    </table>
+    <p class="note">8,700 kJ is the average adult day used on Australian labels and menus. Your own needs may be higher or lower.</p>
+  </section>
+
+  <section>
+    <h2>Calories to kJ chart</h2>
+    <table>
+      <thead><tr><th scope="col">Calories</th><th scope="col">Kilojoules</th></tr></thead>
+      <tbody>
+      <tr><td>50 Cal</td><td>209 kJ</td></tr>
+      <tr><td>100 Cal</td><td>418 kJ</td></tr>
+      <tr><td>150 Cal</td><td>628 kJ</td></tr>
+      <tr><td>200 Cal</td><td>837 kJ</td></tr>
+      <tr><td>250 Cal</td><td>1,046 kJ</td></tr>
+      <tr><td>300 Cal</td><td>1,255 kJ</td></tr>
+      <tr><td>400 Cal</td><td>1,674 kJ</td></tr>
+      <tr><td>500 Cal</td><td>2,092 kJ</td></tr>
+      <tr><td>1,000 Cal</td><td>4,184 kJ</td></tr>
+      <tr><td>2,000 Cal</td><td>8,368 kJ</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="cta out">
+    <h2>Skip the converting</h2>
+    <p style="margin:0">MacroBud is a free Android app that reads nutrition labels in kJ or Calories. Snap the label, say how much you ate, and it does the sums. Every day you log earns treats for your buddy.</p>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.razlab.macrobud">Get it on Google Play</a>
+  </section>
+
+  <section>
+    <h2>Where the kJ in food come from</h2>
+    <p>Protein, carbs and fat each carry a set amount of energy per gram. Labels in Australia work out their energy number from these:</p>
+    <table>
+      <thead><tr><th scope="col">1 gram of</th><th scope="col">Kilojoules</th><th scope="col">Calories, about</th></tr></thead>
+      <tbody>
+      <tr><td>Protein</td><td>17</td><td>4</td></tr>
+      <tr><td>Carbohydrate</td><td>17</td><td>4</td></tr>
+      <tr><td>Fat</td><td>37</td><td>9</td></tr>
+      <tr><td>Alcohol</td><td>29</td><td>7</td></tr>
+      <tr><td>Fibre</td><td>8</td><td>2</td></tr>
+      </tbody>
+    </table>
+    <p>To see where those grams sit on a pack, read <a href="../how-to-read-a-nutrition-label/">how to read a nutrition label</a>.</p>
+  </section>
+
+  <section>
+    <h2>Questions</h2>
+    <details class="out"><summary>Are Calories, Cal and kcal the same?</summary><p>On food, yes. A food Calorie with a capital C is one kilocalorie, or kcal. In science, a small-c calorie is a thousand times smaller, but you won't see that one on a pack.</p></details>
+    <details class="out"><summary>Why does Australia use kilojoules?</summary><p>The kilojoule is the metric unit for energy, and Australian labels have to show it. Brands can add Calories next to it if they want to.</p></details>
+    <details class="out"><summary>Why is my answer a little different from the pack?</summary><p>Rounding. Some people divide by 4.2, others by 4.18 or 4.184, and the pack rounds its own numbers too. A Calorie or two either way doesn't matter.</p></details>
+  </section>
+
+  <p class="note" style="margin-top:36px">General information, not medical advice.</p>
+  <p class="note">Sources: <a href="https://www.betterhealth.vic.gov.au/health/healthyliving/kilojoules-and-calories">Better Health Channel</a> (conversion); Food Standards Code, <a href="https://www.legislation.gov.au/F2015L00481/2024-10-29/2024-10-29/text/original/epub/OEBPS/document_1/document_1.html">Schedule 11</a> (energy per gram); <a href="https://www.nsw.gov.au/health-and-wellbeing/healthy-living/healthy-eating/kilojoules">NSW Government</a> (8,700 kJ).</p>
+</div></main>
+
+<footer><div class="wrap">
+  <p>&copy; 2026 MacroBud &middot; <a href="../">Home</a> &middot; <a href="../protein-calculator/">Protein calculator</a> &middot; <a href="../how-to-read-a-nutrition-label/">How to read a nutrition label</a> &middot; <a href="../high-protein-foods/">High-protein foods</a> &middot; <a href="../weigh-food-raw-or-cooked/">Weigh food raw or cooked?</a> &middot; <a href="/macrobud-privacy/">Privacy policy</a></p>
+  <p>Food or body image worries? Support from the <a href="https://butterfly.org.au">Butterfly Foundation</a>.</p>
+</div></footer>
+<script>
+const KJ = 4.184, kj = document.getElementById('kj'), cal = document.getElementById('cal');
+// whole numbers, or one decimal under 10
+const tidy = n => n < 10 ? Math.round(n * 10) / 10 : Math.round(n);
+const link = (from, to, f) => from.addEventListener('input', () => { const n = from.valueAsNumber; to.value = n >= 0 ? tidy(f(n)) : ''; });
+link(kj, cal, n => n / KJ);
+link(cal, kj, n => n * KJ);
+document.getElementById('conv').addEventListener('submit', e => e.preventDefault());
+console.assert(tidy(1000 / KJ) === 239 && tidy(100 * KJ) === 418 && tidy(17 / KJ) === 4.1, 'kJ converter self-check');
+</script>
+</body>
+</html>
